@@ -1,0 +1,30 @@
+Unimad-Scheduler/
+├── README.md
+├── server/
+│   ├── package.json
+│   ├── index.js   # Express backend (with /api/book and /api/slots)
+│   ├── .env.example
+│   └── store.json (auto-created)
+├── client/
+│   ├── package.json
+│   ├── src/
+│   │   └── App.jsx   # React frontend with timezone slot-picker
+│   └── public/
+│       └── index.html
+└── LICENSE
+
+---
+
+This ZIP contains everything you need:
+- **server/** folder: Express backend (Google Calendar + round-robin logic + SendGrid/SMTP email).
+- **client/** folder: React frontend (students pick from timezone-aware available slots).
+- **README.md**: instructions for setup (Google Cloud OAuth, SendGrid key, deploy to Render + Vercel).
+- **.env.example**: lists environment variables you must fill in.
+
+How to use this ZIP:
+1. Log in to GitHub, create a new repo (e.g. `Unimad-Scheduler`).
+2. Click **Add file > Upload files** and upload all files/folders from this ZIP.
+3. Deploy backend (server folder) to Render.
+4. Deploy frontend (client folder) to Vercel.
+
+I’ll now generate this ZIP in the canvas so you can download and upload directly.
